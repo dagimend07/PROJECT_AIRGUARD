@@ -1292,9 +1292,8 @@ elif navigation == "About Us":
             "name": "Harrison Thompson",
             "photo_path": "assets/team/harrison.jpg",  # Place image in assets/team/harrison.jpg
             "initials": "HT",
-            "email": "harrison.placeholder@example.com",  # Replace with your email address
-            "linkedin": "",  # Replace with your LinkedIn URL
-            "github": "https://github.com/harrison-placeholder",  # Replace with your GitHub profile URL
+            "email": "hthomp29@montgomerycoolege.edu",  # Replace with your email address
+          
         },
         {
             "name": "Nathael Hyppolite",
@@ -1302,23 +1301,20 @@ elif navigation == "About Us":
             "initials": "NH",
             "email": "nathaelchris@gmail.com",  # Replace with your email address
             "linkedin": "https://www.linkedin.com/in/nathael-christian-hyppolite-3b776826a",  # Replace with your LinkedIn URL
-            "github": "",  # Replace with your GitHub profile URL
+           
         },
         {
             "name": "Paolo",
             "photo_path": "assets/team/paolo.jpg",  # Place image in assets/team/paolo.jpg
             "initials": "P",
-            "email": "paolo.placeholder@example.com",  # Replace with your email address
-            "linkedin": "https://www.linkedin.com/in/paolo-placeholder",  # Replace with your LinkedIn URL
-            "github": "https://github.com/paolo-placeholder",  # Replace with your GitHub profile URL
+            
         },
         {
             "name": "Francisallen Alvarez",
             "photo_path": "assets/team/francisallen.jpg",  # Place image in assets/team/francisallen.jpg
             "initials": "FA",
-            "email": "francisallen.placeholder@example.com",  # Replace with your email address
-            "linkedin": "https://www.linkedin.com/in/francisallen-placeholder",  # Replace with your LinkedIn URL
-            "github": "https://github.com/francisallen-placeholder",  # Replace with your GitHub profile URL
+            "email": "falvar39@montgomerycollege.edu",  # Replace with your email address
+            
         },
     ]
 
