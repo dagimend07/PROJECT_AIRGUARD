@@ -11,7 +11,7 @@ def ask_ai_analyst(query, inventory_df=None, pcap_counts=None, api_key=None):
             context += f"PCAP Counts:\n{pcap_counts if pcap_counts is not None else 'None'}\n"
             prompt = (
                 "You are an AI Wireless Security Analyst for Project AirGuard. "
-                "Remember the rule: AI is a copilot, not the evidence. "
+                " Make it short and concise"
                 "Answer the user question, suggest exact Wireshark filters, and provide a 3-step verification checklist.\n\n"
                 f"{context}\nQuestion: {query}"
             )
