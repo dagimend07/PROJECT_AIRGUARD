@@ -15,11 +15,18 @@ def ask_ai_analyst(query, inventory_df=None, pcap_counts=None, api_key=None):
                 "Answer the user question, suggest exact Wireshark filters, and provide a 3-step verification checklist.\n\n"
                 f"{context}\nQuestion: {query}"
             )
-            response = client.models.generate_content(
-                model="gemini-3.5-flash",
-                contents=prompt
-            )
-            return response.text
+                       last_err = None
+            for model_name in ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]:
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=prompt
+                    )
+                    return response.text
+                except Exception as m_err:
+                    last_err = m_err
+                    continue
+            raise last_err if last_err else Exception("Could not generate response from Gemini API.")
         except Exception as e:
             return f"API Connection Notice: {str(e)}\n\nFalling back to built-in Offline Analyst..."
 
