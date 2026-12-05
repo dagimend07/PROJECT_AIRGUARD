@@ -16,7 +16,7 @@ def ask_ai_analyst(query, inventory_df=None, pcap_counts=None, api_key=None):
                 f"{context}\nQuestion: {query}"
             )
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.5-flash",
                 contents=prompt
             )
             return response.text
