@@ -15,7 +15,7 @@ def ask_ai_analyst(query, inventory_df=None, pcap_counts=None, api_key=None):
                 "Answer the user question, suggest exact Wireshark filters, and provide a 3-step verification checklist.\n\n"
                 f"{context}\nQuestion: {query}"
             )
-                       preferred_models = [
+            preferred_models = [
                 "gemini-3.5-flash",
                 "gemini-3.5-flash-lite",
                 "gemini-3.8-flash",
